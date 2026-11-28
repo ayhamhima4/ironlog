@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IronLog — The offline gym log that stays yours</title>
+  <meta name="description" content="IronLog is a private, offline workout logger for Android. Track sets, reps, rest times and personal records — no account, no cloud, no ads.">
+  <meta name="theme-color" content="#0D0D0F">
+  <meta property="og:title" content="IronLog — Every set counts. Keep every one.">
+  <meta property="og:description" content="A private, offline gym log for Android. Your workouts, your exercise library, your data.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Shared icon sprite -->
+  <svg class="icon-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="M3 9v6m3-8v10m12-10v10m3-8v6M6 12h12"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 19V5m0 14h16M7 15l4-5 3 3 5-7"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.1 7.5 9.5 4.4-1.4 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0V4ZM8 6H5v2a3 3 0 0 0 3 3m8-5h3v2a3 3 0 0 1-3 3m-4 3v4m-3 3h6"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v2m0 15v2M2.5 12h2m15 0h2M5.3 5.3l1.4 1.4m10.6 10.6 1.4 1.4m0-13.4-1.4 1.4M6.7 17.3l-1.4 1.4"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 19h16"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3c1 3-1.5 4-1.5 6.5A2.5 2.5 0 0 0 13 12c1.5 0 2-1.5 2-3 2 2 3 3.7 3 6a6 6 0 0 1-12 0c0-4 3-6 6-12Z"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="IronLog home">
+        <span class="brand-mark"><svg class="icon"><use href="#i-dumbbell"/></svg></span>
+        <span class="brand-name">IRON<span>LOG</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <svg class="icon icon-open"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close"><use href="#i-close"/></svg>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#screens">Screens</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-small btn-primary" href="#download">Get the app</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Offline gym log for Android &amp; browser</p>
+          <h1>Every set counts.<br><span>Keep every one.</span></h1>
+          <p class="hero-sub">IronLog is a private workout logger that lives on your device. Build your exercise library, log sets after training, track personal records — no account, no cloud, no noise.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="app/index.html">Open the web app <svg class="icon"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-outline btn-lg" href="#how">See how it works</a>
+          </div>
+          <ul class="hero-points">
+            <li><svg class="icon"><use href="#i-check"/></svg> Works in airplane mode</li>
+            <li><svg class="icon"><use href="#i-check"/></svg> No login or account</li>
+            <li><svg class="icon"><use href="#i-check"/></svg> No ads or analytics</li>
+            <li><svg class="icon"><use href="#i-check"/></svg> Dark theme, always</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Preview of the IronLog week screen">
+          <div class="phone">
+            <div class="phone-screen">
+              <div class="mock-topbar">
+                <span class="mock-brand"><svg class="icon"><use href="#i-dumbbell"/></svg> IRONLOG</span>
+                <span class="mock-streak"><svg class="icon"><use href="#i-flame"/></svg> 6</span>
+              </div>
+              <div class="mock-week-head">
+                <div><span class="mock-kicker">THIS WEEK</span><strong>Nov 21 – Nov 27</strong></div>
+                <div class="mock-arrows"><span>‹</span><span>›</span></div>
+              </div>
+              <div class="mock-days">
+                <div class="mock-day trained"><span class="mock-day-name">SAT</span><span class="mock-check"><svg class="icon"><use href="#i-check"/></svg></span><span class="mock-day-meta">Chest · Tris</span><span class="mock-day-stat">42m · 8.4t</span></div>
+                <div class="mock-day rest"><span class="mock-day-name">SUN</span><svg class="icon mock-moon"><use href="#i-moon"/></svg><span class="mock-day-meta">Rest Day</span><span class="mock-day-stat">OFF</span></div>
+                <div class="mock-day trained"><span class="mock-day-name">MON</span><span class="mock-check"><svg class="icon"><use href="#i-check"/></svg></span><span class="mock-day-meta">Back · Biceps</span><span class="mock-day-stat">51m · 11.2t</span></div>
+                <div class="mock-day rest"><span class="mock-day-name">TUE</span><svg class="icon mock-moon"><use href="#i-moon"/></svg><span class="mock-day-meta">Rest Day</span><span class="mock-day-stat">OFF</span></div>
+                <div class="mock-day trained"><span class="mock-day-name">WED</span><span class="mock-check"><svg class="icon"><use href="#i-check"/></svg></span><span class="mock-day-meta">Legs · Core</span><span class="mock-day-stat">55m · 14.8t</span></div>
+                <div class="mock-day today"><span class="mock-day-name">THU</span><span class="mock-today-tag">TODAY</span><span class="mock-day-meta">Not logged yet</span><span class="mock-log-btn">+ Log workout</span></div>
+                <div class="mock-day future"><span class="mock-day-name">FRI</span><span class="mock-lock">· · ·</span><span class="mock-day-meta">Upcoming</span></div>
+              </div>
+              <div class="mock-tabs"><span class="active"><svg class="icon"><use href="#i-calendar"/></svg>Week</span><span><svg class="icon"><use href="#i-list"/></svg>Exercises</span><span><svg class="icon"><use href="#i-chart"/></svg>History</span><span><svg class="icon"><use href="#i-settings"/></svg>Settings</span></div>
+            </div>
+          </div>
+          <div class="float-card float-pr"><span class="float-icon trophy"><svg class="icon"><use href="#i-trophy"/></svg></span><span><small>NEW PERSONAL RECORD</small><strong>Bench Press · 102.5 kg</strong></span></div>
+          <div class="float-card float-offline"><span class="float-icon"><svg class="icon"><use href="#i-shield"/></svg></span><span><small>PRIVATE BY DESIGN</small><strong>100% on-device</strong></span></div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="trust-strip reveal">
+          <span><svg class="icon"><use href="#i-shield"/></svg> No network permission</span>
+          <span><svg class="icon"><use href="#i-dumbbell"/></svg> Built for one lifter</span>
+          <span><svg class="icon"><use href="#i-clock"/></svg> Per-exercise rest timers</span>
+          <span><svg class="icon"><use href="#i-chart"/></svg> PRs and history</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">The essentials, done right</p>
+          <h2>Everything you need. Nothing you don't.</h2>
+          <p>IronLog is built around the way you actually train: quick logging after the session, your own exercise library, and the numbers that matter.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal"><span class="feature-icon lime"><svg class="icon"><use href="#i-calendar"/></svg></span><h3>Your week, at a glance</h3><p>Saturday to Friday. See trained days, rest days, muscles, volume and duration in one clean view.</p></article>
+          <article class="feature-card reveal"><span class="feature-icon lime"><svg class="icon"><use href="#i-dumbbell"/></svg></span><h3>Your exercise library</h3><p>Name, photos, muscle, equipment, default sets and reps — plus a rest time that belongs to each exercise.</p></article>
+          <article class="feature-card reveal"><span class="feature-icon blue"><svg class="icon"><use href="#i-clock"/></svg></span><h3>Rest, your way</h3><p>Start a per-exercise rest timer when you're ready. See your next set and what you lifted last time.</p></article>
+          <article class="feature-card reveal"><span class="feature-icon lime"><svg class="icon"><use href="#i-trophy"/></svg></span><h3>Last time &amp; suggestions</h3><p>IronLog shows your previous sets and suggests a sensible next weight. One tap to apply it to every set.</p></article>
+          <article class="feature-card reveal"><span class="feature-icon blue"><svg class="icon"><use href="#i-chart"/></svg></span><h3>Records that stick</h3><p>Qualifying sets earn a PR badge. Search your history by day, week, month, muscle or exercise name.</p></article>
+          <article class="feature-card reveal"><span class="feature-icon lime"><svg class="icon"><use href="#i-search"/></svg></span><h3>Find any session</h3><p>Jump to a date with the calendar, filter by muscle, or search notes and exercise names from past workouts.</p></article>
+          <article class="feature-card reveal"><span class="feature-icon blue"><svg class="icon"><use href="#i-settings"/></svg></span><h3>kg or lb — your call</h3><p>Everything is stored in kilograms and displayed in your preferred unit. Sound, vibration and reminders are yours to tune.</p></article>
+          <article class="feature-card reveal"><span class="feature-icon lime"><svg class="icon"><use href="#i-download"/></svg></span><h3>Backups you control</h3><p>Export or import a single ZIP of your data and photos. Your workout history never depends on a server.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section section-alt" id="how">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Three steps</p>
+          <h2>Log it before you forget it.</h2>
+          <p>No live-session tracking, no timers running in the background while you train. Log the workout when it suits you.</p>
+        </div>
+        <div class="steps">
+          <article class="step reveal"><span class="step-num">01</span><h3>Build your library</h3><p>Add the exercises you actually do. Snap a photo, set your rest time, default sets and reps, and a starting weight.</p><span class="step-line" aria-hidden="true"></span></article>
+          <article class="step reveal"><span class="step-num">02</span><h3>Log after training</h3><p>Pick the muscles you trained, add exercises, then enter weight and reps per set. Previous sets are filled in for you.</p><span class="step-line" aria-hidden="true"></span></article>
+          <article class="step reveal"><span class="step-num">03</span><h3>Watch it add up</h3><p>Your week updates instantly. Check your history, chase the next PR, and export a backup whenever you want.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREENS -->
+    <section class="section" id="screens">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Inside the app</p>
+          <h2>Designed for dark rooms and heavy sets.</h2>
+          <p>Large numerals, real touch targets, and a palette that stays out of the way. Every screen fits a 360dp phone.</p>
+        </div>
+
+        <div class="screens-grid">
+          <div class="screen-card reveal">
+            <div class="screen-preview preview-log">
+              <div class="preview-head"><span>‹ Log Workout</span><small>Friday, Nov 27</small></div>
+              <div class="preview-line strong">Chest <span class="tag">+ Back</span></div>
+              <div class="preview-exercise"><div class="preview-thumb"></div><div><strong>Bench Press</strong><small>Rest 3:00</small></div><span class="rest-chip">Start</span></div>
+              <div class="preview-sets"><div><span>1</span><b>80 × 8</b><i class="done">✓</i></div><div><span>2</span><b>80 × 8</b><i class="done">✓</i></div><div><span>3</span><b>77.5 × 8</b><i></i></div></div>
+              <div class="preview-cta">Save Workout</div>
+            </div>
+            <h3>Log Workout</h3><p>Muscles, exercises, sets, notes and one-tap save.</p>
+          </div>
+
+          <div class="screen-card reveal">
+            <div class="screen-preview preview-library">
+              <div class="preview-head"><span>My Exercises <small class="count">12</small></span><small>⌕ Search</small></div>
+              <div class="preview-exercise"><div class="preview-thumb"></div><div><strong>Bench Press</strong><small>Chest · Barbell</small></div><span class="pr-chip">PR 102.5</span></div>
+              <div class="preview-exercise"><div class="preview-thumb"></div><div><strong>Pull Up</strong><small>Back · Bodyweight</small></div><span class="pr-chip">PR 15</span></div>
+              <div class="preview-exercise"><div class="preview-thumb"></div><div><strong>Squat</strong><small>Quads · Barbell</small></div><span class="pr-chip">PR 140</span></div>
+              <div class="preview-fab">+</div>
+            </div>
+            <h3>Exercise library</h3><p>Photos, rest times, filters and all-time PRs.</p>
+          </div>
+
+          <div class="screen-card reveal">
+            <div class="screen-preview preview-history">
+              <div class="preview-head"><span>History</span><small>Day / Week / Month</small></div>
+              <div class="preview-calendar"><span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><i></i><i></i><i class="mark"></i><i></i><i></i><i class="mark"></i><i></i><i></i><i class="mark"></i><i></i><i></i><i class="mark"></i><i></i><i></i><i class="mark"></i><i></i><i></i><i class="mark"></i></div>
+              <div class="preview-week"><strong>Week of Nov 21 – Nov 27</strong><small>3 workouts · 34.4 t</small></div>
+              <div class="preview-week"><strong>Week of Nov 14 – Nov 20</strong><small>4 workouts · 41.8 t</small></div>
+            </div>
+            <h3>History</h3><p>Every session, searchable by date, muscle or name.</p>
+          </div>
+
+          <div class="screen-card reveal">
+            <div class="screen-preview preview-settings">
+              <div class="preview-head"><span>Settings</span><small>v1.0.0</small></div>
+              <div class="preview-setting"><span>Units</span><span class="segment"><b>kg</b> lb</span></div>
+              <div class="preview-setting"><span>Rest sound</span><span class="switch on"></span></div>
+              <div class="preview-setting"><span>Vibration</span><span class="switch on"></span></div>
+              <div class="preview-setting"><span>Reminders</span><span class="switch"></span></div>
+              <div class="preview-setting"><span>Export backup</span><span class="mini-arrow">↗</span></div>
+              <div class="preview-note">All data is stored only on this device.</div>
+            </div>
+            <h3>Settings</h3><p>Units, rest feedback, reminders and backup in one place.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIVACY -->
+    <section class="section privacy">
+      <div class="container privacy-grid">
+        <div class="reveal">
+          <p class="eyebrow">Privacy, by architecture</p>
+          <h2>Your log stays on your phone.</h2>
+          <p>IronLog has no account system, no cloud sync and no network permission. It doesn't collect analytics or show ads. There is no server that knows when you train.</p>
+          <ul class="privacy-list">
+            <li><svg class="icon"><use href="#i-check"/></svg><span><strong>Offline first</strong> — works fully in airplane mode</span></li>
+            <li><svg class="icon"><use href="#i-check"/></svg><span><strong>One user</strong> — no profiles, no sharing, no social feed</span></li>
+            <li><svg class="icon"><use href="#i-check"/></svg><span><strong>Portable data</strong> — export a ZIP whenever you like</span></li>
+          </ul>
+        </div>
+        <div class="privacy-visual reveal" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="privacy-core"><svg class="icon"><use href="#i-shield"/></svg><strong>YOUR DATA</strong><small>ON THIS DEVICE</small></div>
+          <span class="orbit-label label-one">✕ Cloud</span>
+          <span class="orbit-label label-two">✕ Analytics</span>
+          <span class="orbit-label label-three">✕ Ads</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="container faq-grid">
+        <div class="section-head left reveal"><p class="eyebrow">Good questions</p><h2>Frequently asked</h2><p>Anything else? The app is meant to be simple — that's the point.</p></div>
+        <div class="faq-list reveal">
+          <details><summary>Does IronLog need an internet connection?<svg class="icon"><use href="#i-chevron"/></svg></summary><p>No. The app has no network permission and works entirely offline, including on flights and in the gym basement.</p></details>
+          <details><summary>Can I use pounds instead of kilograms?<svg class="icon"><use href="#i-chevron"/></svg></summary><p>Yes. Choose kg or lb in Settings. Everything is stored in kilograms and converted only for display and input.</p></details>
+          <details><summary>What happens if I delete an exercise?<svg class="icon"><use href="#i-chevron"/></svg></summary><p>It's archived, not erased. Past workouts keep the exercise name and photos through snapshots, so your history stays intact.</p></details>
+          <details><summary>How do I back up my workouts?<svg class="icon"><use href="#i-chevron"/></svg></summary><p>Use Export backup in Settings to create one ZIP with your data and photos. Import restores everything on the same or a new device.</p></details>
+          <details><summary>Do I have to log my workout live?<svg class="icon"><use href="#i-chevron"/></svg></summary><p>No. IronLog is built for quick entry after the workout. You can still start a rest timer per exercise while you train.</p></details>
+          <details><summary>Will there be an iPhone version?<svg class="icon"><use href="#i-chevron"/></svg></summary><p>IronLog is an Android app. There are no iOS plans in the current spec.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOWNLOAD -->
+    <section class="section" id="download">
+      <div class="container">
+        <div class="download-card reveal">
+          <div class="download-glow" aria-hidden="true"></div>
+          <span class="feature-icon lime big"><svg class="icon"><use href="#i-dumbbell"/></svg></span>
+          <p class="eyebrow">Ready when you are</p>
+          <h2>Log your next session in IronLog.</h2>
+          <p>One app. One lifter. Every rep accounted for.</p>
+          <div class="hero-actions center">
+            <a class="btn btn-primary btn-lg" href="#" data-download-link>Download for Android <svg class="icon"><use href="#i-download"/></svg></a>
+            <a class="btn btn-outline btn-lg" href="app/index.html">Use the web app now</a>
+          </div>
+          <p class="download-hint" data-download-hint>Download link not set yet — replace <code>#</code> on the <code>data-download-link</code> element in <code>index.html</code> with your APK or store URL.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#top"><span class="brand-mark"><svg class="icon"><use href="#i-dumbbell"/></svg></span><span class="brand-name">IRON<span>LOG</span></span></a>
+      <p>Private, offline workout logging. Built for one.</p>
+      <p class="footer-meta">© <span id="year">2026</span> IronLog · <a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+</body>
+</html>
